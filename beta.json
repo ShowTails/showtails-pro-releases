@@ -1,11 +1,11 @@
 {
-  "version": "0.1.13",
-  "notes": "Improved pedigree customization persistence, restored offline pan and zoom controls, corrected DOB formatting, and improved eight-generation pedigree text contrast in dark mode.",
-  "pub_date": "2026-11-26T00:35:54Z",
+  "version": "0.1.75",
+  "notes": "Added Breed Composition Tracking, Show Report and E-Leg OCR, advanced document management, and reliability improvements.",
+  "pub_date": "2026-11-29T14:53:11Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWDM4Z3dBQWZLQVFpRktnbC91b1JXdlJVMXVsRmVwWXhwc0FJTFNnejVxL1JMTEU5dmdXZm00d3paa2tDa2lwdFZTNW5TSVh5eThDMEhScmUxcHhZRVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjUzMjU1CWZpbGU6U2hvd1RhaWxzIFByb18wLjEuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xMwp5WFRtMHZYREJ0cER3bXFaZ3cya2Z2T3lQc1l4L245ZUUvc0k0R2VBdW1TTXYwK3ZKL3drYWZlTkdjVzlvRzRUWFAwQXRhZkpMRFV4Y3RldnRDdXhEZz09Cg==",
-      "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.13/ShowTails.Pro_0.1.13_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWDBtL1JRWGdvVTNTS0dvYkZiajZ0bGJGVWpFSGV3eFZoK2Y2NXJ4VldpYXUzNmlFSkUxWlVteStPR3V3ZENiYjA5TEFVT2M4bGNWcXZYOXI0RHVpa3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTYyNTY5CWZpbGU6U2hvd1RhaWxzIFByb18wLjEuNzVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS43NQpWM3JxQVNCak1SdktJS3dpZUZJL09admQwSGQ3TkZ1NWtEajlzeXZMOWFuWjhSR0xjSVVZY1JEd3dXUy95YzNkaUFRSUFtUEozQ21Ha2FQNVBLNXdBZz09Cg==",
+      "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.75/ShowTails.Pro_0.1.75_x64-setup.exe"
     }
   }
 }
