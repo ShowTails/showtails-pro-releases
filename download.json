@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "enabled": false,
+  "channel": "founder-beta",
+  "version": "0.1.75",
+  "platform": "windows-x86_64",
+  "fileName": "ShowTails.Pro_0.1.75_x64-setup.exe",
+  "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.75/ShowTails.Pro_0.1.75_x64-setup.exe",
+  "sizeBytes": 60226786,
+  "sha256": "8f0e8374527255e67af60fb95068cc3ea45c593d78cd46c4a884bd1235a91878",
+  "releaseUrl": "https://github.com/ShowTails/showtails-pro-releases/releases/tag/v0.1.75",
+  "status": "pending-acceptance"
+}
