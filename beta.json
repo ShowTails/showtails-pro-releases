@@ -1,11 +1,11 @@
 {
-  "version": "0.1.80",
-  "notes": "Approved Founder Beta release. Aligns automatic updates with the v0.1.80 initial installer.",
-  "pub_date": "2026-12-01T03:44:15Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWDRpb2lzNUFHY2FmVThNRmplblBPQTBMS2tQTVdaQkcwVDd4QldpclVaeVI3QmcxSWIyQlJIbVR6Z3U4d1dlQThGeGNiOE43bDRicHpReFNZQUpVSmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU2MzQ5CWZpbGU6U2hvd1RhaWxzLlByb18wLjEuODBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS44MApvcjVvSTFNZm1jVVJrdm5SZWtsdW9vMjY2VDlhcjg3WjNkdUdwUVNYbkdxdHpBM0tMd3dReGdudVFNLzNLSnNYNHgxTzJMSThHczBSWTh2cUVscUZCZz09Cg==",
-      "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.80/ShowTails.Pro_0.1.80_x64-setup.exe"
-    }
-  }
+    "version":  "0.1.81",
+    "notes":  "ShowTails Pro 0.1.81\n\n- Glide account import honors duplicate records marked Skip and opens the imported user and primary rabbitry after verifying the save. The import saves the profile, rabbits, related records, and media together.\n- Interrupted setup can resume using the existing verified license and saved acceptance of the current Terms. Reimporting the same Glide export into the original rabbitry can restore missing media without recreating rabbits already saved from that export.\n- Signed update notifications are available during Terms, activation, Welcome, account import, and profile creation. Installation waits for active imports and saves, and ShowTails creates a verified database safety backup before installer handoff.\n- The pinned OCR runtime and its third-party notices are unchanged. The matching OCR corresponding-source archive accompanies this release.",
+    "pub_date":  "2026-12-01T21:16:47Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWDM2UitLOWdjdzB0dFVib1h5Z2ZnaEU2NXRtZENjY2JaOGZVUkJoRnVIOEpLQjJyY0pjeDFkbkpyM1R6QThxdDY2NzQxdXVkQWtsTzQxWUpsYmN2dGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTU4OTc5CWZpbGU6U2hvd1RhaWxzLlByb18wLjEuODFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS44MQpHb1BIT2U2MmdxRUVzd3hvWmRORldQbFJuNnBMaUU4bHhSSWU2VHg3R2liekN6RkhFSi9KVkNyeVBMS0pGMHY4VHd3VWlETlFsVm9DSFV2aXZNSnNEUT09Cg==",
+                                             "url":  "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.81/ShowTails.Pro_0.1.81_x64-setup.exe"
+                                         }
+                  }
 }
