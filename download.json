@@ -1,13 +1,21 @@
 {
   "schemaVersion": 1,
-  "enabled": false,
+  "enabled": true,
+  "status": "approved",
   "channel": "founder-beta",
-  "version": "0.1.75",
   "platform": "windows-x86_64",
-  "fileName": "ShowTails.Pro_0.1.75_x64-setup.exe",
-  "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.75/ShowTails.Pro_0.1.75_x64-setup.exe",
-  "sizeBytes": 60226786,
-  "sha256": "8f0e8374527255e67af60fb95068cc3ea45c593d78cd46c4a884bd1235a91878",
-  "releaseUrl": "https://github.com/ShowTails/showtails-pro-releases/releases/tag/v0.1.75",
-  "status": "pending-acceptance"
+  "version": "0.1.82",
+  "fileName": "ShowTails.Pro_0.1.82_x64-setup.exe",
+  "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.82/ShowTails.Pro_0.1.82_x64-setup.exe",
+  "sizeBytes": 17399240,
+  "sha256": "c4555b388cb25c778f1122106c0054bdae921835d71c45690e274da774d37e25",
+  "releaseUrl": "https://github.com/ShowTails/showtails-pro-releases/releases/tag/v0.1.82",
+  "thirdPartyLicensesUrl": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.82/THIRD-PARTY-NOTICES.txt",
+  "correspondingSource": {
+    "version": "0.1.82",
+    "fileName": "ShowTails-OCR-Corresponding-Source-0.1.82.zip",
+    "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.82/ShowTails-OCR-Corresponding-Source-0.1.82.zip",
+    "sizeBytes": 327918570,
+    "sha256": "ee3e74e31da8ed8a73e82c8f41e2bb5667d75f73bc5ad5466342f78c687731c5"
+  }
 }
