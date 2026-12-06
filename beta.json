@@ -1,11 +1,11 @@
 {
-  "version": "0.1.82",
-  "notes": "Adds guided help and in-app support tickets, configurable My Rabbits columns, and improvements to pedigree scan review and display.",
-  "pub_date": "2026-12-05T11:41:45Z",
+  "version": "0.1.83",
+  "notes": "Raises the Founder .showtails account import limit to 50 MB.",
+  "pub_date": "2026-12-06T16:58:48Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWDdQdEhmaTIwTWoyV1NwQ0szTnhPVzkwQWlNQ3JvZEpXN2dUL2tScUdLUzRJV2ZtcUVHUHZ1VVdLVXlrUTdWMWEwbzZRYlpYRUVRL2JIOU1tSitSaXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDY5Njc0CWZpbGU6U2hvd1RhaWxzLlByb18wLjEuODJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS44Mgp6MmdINForcnhWb2QrL0VxVzlwSnliVFR4M2pJcFRBN0hKWVNyaEx5NkZRNDFPbFpVSWlIQmJMK0RXRWZiUWhNdnlFb1hMMWhlNDhxRktjeUU2ajREdz09Cg==",
-      "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.82/ShowTails.Pro_0.1.82_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWCtWak1IamZHUm1YRHBCSHUvbThZVzl0TFZNdGhtR0cwOGNhTWVGUVJ4S3grZU9wSER2VjZxOHZSdXVuQUpYUHhybHl4ZzJqaC9OeWMzd1hCZWN2V1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc1ODI0CWZpbGU6U2hvd1RhaWxzLlByb18wLjEuODNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS44MwphcXMyOVlON2l0RmVMZFhjUk1wWDJqTU03bm5MUTkwS0k2QnY4YitOMWozWk1VNThoMi9yamZXMVJvd3Z1alFodi9yVXY0VHdiSlFrdDYxN0pzeGNCQT09Cg==",
+      "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.83/ShowTails.Pro_0.1.83_x64-setup.exe"
     }
   }
 }
