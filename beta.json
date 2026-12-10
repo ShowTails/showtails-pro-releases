@@ -1,11 +1,11 @@
 {
-  "version": "0.1.84",
-  "notes": "- Cavy support for pedigrees, breeding, litters, shows, report cards, and sales.\n- Improved Color Review and registration and Grand Champion numbers in account imports.\n- License badges, bug fixes, and a more consistent interface.",
-  "pub_date": "2026-12-10T04:08:39Z",
+  "version": "0.1.86",
+  "notes": "Fixes missing weights after account imports and allows account imports to finish when a PDF is listed as a photo.",
+  "pub_date": "2026-12-10T15:12:09Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWDVoOWdQTTZpL0MxNmNwd1pZZmNMKzZJWnFNTGlpRkFoZkI2UmRJOGtqeWlGSXZ1dkVmN3ozTElxcFd2NDJITmRYNWhPeVVDaEpkSmo1YVAybGN5aVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc0ODI0CWZpbGU6U2hvd1RhaWxzLlByb18wLjEuODRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS44NAphYlg4K1NZRHNwZEhtZG9iSG5ackhmOGpJTmJUUWZ1U21mV29JVUw1bnBFK1M0UjN3RE1JK296cXI4bkVRZ1RmeEkrRk1XM2xibUNFZzRnNWl0cllBZz09Cg==",
-      "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.84/ShowTails.Pro_0.1.84_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWDJmMG15eHBZRDFyL2ZIY2V4VU82NFpYTStJYVZ0bE5Sd2NzMTdyWVB0dHF1Z0NEY056ZTVLeGhiYTJaYXVlcFFrNTdFWWppcGRQejYzTks4QlU1VUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE0MTcwCWZpbGU6U2hvd1RhaWxzLlByb18wLjEuODZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS44NgpRbzZiMlZkZENLQ056ODVwM20rbXFlelFJT2htN0svMDlsNmNnRnQ1T0tmZGZURkE2Vm5XWmlNbFlSN2tmWUhUaXVjd1c4K1YybmV0T3RvOVNMWTdBUT09Cg==",
+      "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.86/ShowTails.Pro_0.1.86_x64-setup.exe"
     }
   }
 }
