@@ -1,11 +1,11 @@
 {
-  "version": "0.1.86",
-  "notes": "Fixes missing weights after account imports and allows account imports to finish when a PDF is listed as a photo.",
-  "pub_date": "2026-12-10T15:12:09Z",
+  "version": "0.1.87",
+  "notes": "Restores missing profile and Tracker weights from account imports. The latest Tracker weight now appears as the current weight without deleting earlier readings.",
+  "pub_date": "2026-12-10T16:16:10Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWDJmMG15eHBZRDFyL2ZIY2V4VU82NFpYTStJYVZ0bE5Sd2NzMTdyWVB0dHF1Z0NEY056ZTVLeGhiYTJaYXVlcFFrNTdFWWppcGRQejYzTks4QlU1VUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE0MTcwCWZpbGU6U2hvd1RhaWxzLlByb18wLjEuODZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS44NgpRbzZiMlZkZENLQ056ODVwM20rbXFlelFJT2htN0svMDlsNmNnRnQ1T0tmZGZURkE2Vm5XWmlNbFlSN2tmWUhUaXVjd1c4K1YybmV0T3RvOVNMWTdBUT09Cg==",
-      "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.86/ShowTails.Pro_0.1.86_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWDVQdUpRdFEvN3FXZzd1RXZsMXFGSlVRdjU1bUlBKzNWRyt2OTN5RUhXTjFMZnBTTkhEU0Vtb0I0T3BJeHFOU3RvUDBXSTJrY2FjdGMwRzRLNUZUVXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE4NjAyCWZpbGU6U2hvd1RhaWxzLlByb18wLjEuODdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS44NwoxNzZ2S1ZhMjV0SEZSNnZSTVVOZjJ0SDFTZVAyeXE1VWcrcWptc0cyLzJHcUVTMEgzcTBxVVJpV2hvZG00WmdLVzlzWVpmTFhyVkFkUXBPaHNsK0tCdz09Cg==",
+      "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.87/ShowTails.Pro_0.1.87_x64-setup.exe"
     }
   }
 }
