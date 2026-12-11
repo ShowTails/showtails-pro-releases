@@ -1,11 +1,11 @@
 {
-  "version": "0.1.87",
-  "notes": "Restores missing profile and Tracker weights from account imports. The latest Tracker weight now appears as the current weight without deleting earlier readings.",
-  "pub_date": "2026-12-10T16:16:10Z",
+  "version": "0.1.88",
+  "notes": "Corrects pounds-and-ounces conversion for legacy account imports and respects the selected weight units on pedigrees.",
+  "pub_date": "2026-12-11T02:21:09Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWDVQdUpRdFEvN3FXZzd1RXZsMXFGSlVRdjU1bUlBKzNWRyt2OTN5RUhXTjFMZnBTTkhEU0Vtb0I0T3BJeHFOU3RvUDBXSTJrY2FjdGMwRzRLNUZUVXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE4NjAyCWZpbGU6U2hvd1RhaWxzLlByb18wLjEuODdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS44NwoxNzZ2S1ZhMjV0SEZSNnZSTVVOZjJ0SDFTZVAyeXE1VWcrcWptc0cyLzJHcUVTMEgzcTBxVVJpV2hvZG00WmdLVzlzWVpmTFhyVkFkUXBPaHNsK0tCdz09Cg==",
-      "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.87/ShowTails.Pro_0.1.87_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWDVlS0M0dXE3K1B3Vll0ZnlhTTdBVkFReUF1bU4vMXZXNDYvU3FxNXAxWkVTWUJPOGJQUmltUXBiWFdkYWVzVU9idk5BQW9ZaGlqbGZVeWxXVVRNYmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTU0NTA4CWZpbGU6U2hvd1RhaWxzLlByb18wLjEuODhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS44OApXM0oxcGw2RnhXcHRmSkQvd3cxK3M4WmhJR0pXdEl4RkJNMDRkZ0FrT1JmMFRtUFV0RTZoUFVENy9lNGtJN3QwZGtQbkVmZ1ZkLzVEWldqQk8xZzVCQT09Cg==",
+      "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.88/ShowTails.Pro_0.1.88_x64-setup.exe"
     }
   }
 }
