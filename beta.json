@@ -1,11 +1,11 @@
 {
-  "version": "0.1.89",
-  "notes": "Calendar reminder templates and task colors; Free-to-Pro upgrade; larger account imports and show and litter improvements.",
-  "pub_date": "2026-12-12T02:08:12Z",
+  "version": "0.1.90",
+  "notes": "Compatibility Stats for buck and doe pairings; fixes Windows activation for paid Pro licenses and hides internal Admin activation from public builds.",
+  "pub_date": "2026-12-12T17:25:14Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWDVxOGIwYkY4Z1VPb1ZRTHN2T0pqdGhBQXBpeHpjemRnTE81YkdtSStqNDZsdnh5WFRyTFkvMVFqTjRNZG1ZNEo0VHdOMVBjVzBjbjNFRGEyRXlTREFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQwNjI2CWZpbGU6U2hvd1RhaWxzLlByb18wLjEuODlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS44OQo0SjB1eUcxQ1JxK1VaOVMwbmNmRVFTNllFdXNHaU8xRGpnRldBNG9oRE5pR0JNa3A3V1RqcFkyUXMybzJKR0w4UnYxeG9UKzVVQWgrTjNBTWxkakhEUT09Cg==",
-      "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.89/ShowTails.Pro_0.1.89_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWC9jcU85b2JpdjBGeXRrMmNweDVQbmFEZ2Q1aHIyZVNVZHB2WVdWSlZ5NXF4Z2FOZzhidm9VSExXM2hnQVMvZlBNVldnYUNCMVdXMTBpSkJTTkxtS0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk1NzQ5CWZpbGU6U2hvd1RhaWxzLlByb18wLjEuOTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS45MAp0QWRmUGZkTlVDbUt1L0k4T2Z5TndVRUd3TFppZWtJay8wVXhQMEhHSy9KYm9Mcm9mQnB4aTRJRTN3VXdRbm9qcnh6TnFkSVhQTkJRdnF2SXIvU0FCUT09Cg==",
+      "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.90/ShowTails.Pro_0.1.90_x64-setup.exe"
     }
   }
 }
