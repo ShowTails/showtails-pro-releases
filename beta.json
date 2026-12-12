@@ -1,11 +1,11 @@
 {
-  "version": "0.1.88",
-  "notes": "Corrects pounds-and-ounces conversion for legacy account imports and respects the selected weight units on pedigrees.",
-  "pub_date": "2026-12-11T02:21:09Z",
+  "version": "0.1.89",
+  "notes": "Calendar reminder templates and task colors; Free-to-Pro upgrade; larger account imports and show and litter improvements.",
+  "pub_date": "2026-12-12T02:08:12Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWDVlS0M0dXE3K1B3Vll0ZnlhTTdBVkFReUF1bU4vMXZXNDYvU3FxNXAxWkVTWUJPOGJQUmltUXBiWFdkYWVzVU9idk5BQW9ZaGlqbGZVeWxXVVRNYmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTU0NTA4CWZpbGU6U2hvd1RhaWxzLlByb18wLjEuODhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS44OApXM0oxcGw2RnhXcHRmSkQvd3cxK3M4WmhJR0pXdEl4RkJNMDRkZ0FrT1JmMFRtUFV0RTZoUFVENy9lNGtJN3QwZGtQbkVmZ1ZkLzVEWldqQk8xZzVCQT09Cg==",
-      "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.88/ShowTails.Pro_0.1.88_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWDVxOGIwYkY4Z1VPb1ZRTHN2T0pqdGhBQXBpeHpjemRnTE81YkdtSStqNDZsdnh5WFRyTFkvMVFqTjRNZG1ZNEo0VHdOMVBjVzBjbjNFRGEyRXlTREFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQwNjI2CWZpbGU6U2hvd1RhaWxzLlByb18wLjEuODlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS44OQo0SjB1eUcxQ1JxK1VaOVMwbmNmRVFTNllFdXNHaU8xRGpnRldBNG9oRE5pR0JNa3A3V1RqcFkyUXMybzJKR0w4UnYxeG9UKzVVQWgrTjNBTWxkakhEUT09Cg==",
+      "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.89/ShowTails.Pro_0.1.89_x64-setup.exe"
     }
   }
 }
