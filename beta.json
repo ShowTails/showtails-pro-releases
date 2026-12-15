@@ -1,11 +1,11 @@
 {
-  "version": "0.1.90",
-  "notes": "Compatibility Stats for buck and doe pairings; fixes Windows activation for paid Pro licenses and hides internal Admin activation from public builds.",
-  "pub_date": "2026-12-12T17:25:14Z",
+  "version": "0.1.91",
+  "notes": "Adds Evans match review and backed-up rabbit merging, Compatibility Stats scorecards and color charts, pedigree Total Legs, Vienna Carrier in My Rabbits, and the Glide Pending breeding fix.",
+  "pub_date": "2026-12-15T16:13:33Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWC9jcU85b2JpdjBGeXRrMmNweDVQbmFEZ2Q1aHIyZVNVZHB2WVdWSlZ5NXF4Z2FOZzhidm9VSExXM2hnQVMvZlBNVldnYUNCMVdXMTBpSkJTTkxtS0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk1NzQ5CWZpbGU6U2hvd1RhaWxzLlByb18wLjEuOTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS45MAp0QWRmUGZkTlVDbUt1L0k4T2Z5TndVRUd3TFppZWtJay8wVXhQMEhHSy9KYm9Mcm9mQnB4aTRJRTN3VXdRbm9qcnh6TnFkSVhQTkJRdnF2SXIvU0FCUT09Cg==",
-      "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.90/ShowTails.Pro_0.1.90_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWDVuSElZQU5LRytPRXlWaDZtcGtLK2o4SnozSWZONWtkMlgyR0FMU1lObWRzUTRXVGRnVzFrNjZkSVpoRHZzVTBSN2ZPd2FjbzZlU1kyVk51WjI2eHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUwMDA3CWZpbGU6U2hvd1RhaWxzLlByb18wLjEuOTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS45MQpSNmF5OHZ3U2NXY09BcjdUTzQ3RTZhTVF5MDlkVGZCbXVZN0gxSWttbzNBcWNtSTlWa1lPU3I0SnVIK21mTndDUzNOalJjVElQSmppSGhlbWJidndCUT09Cg==",
+      "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.91/ShowTails.Pro_0.1.91_x64-setup.exe"
     }
   }
 }
