@@ -1,11 +1,11 @@
 {
-  "version": "0.1.91",
-  "notes": "Adds Evans match review and backed-up rabbit merging, Compatibility Stats scorecards and color charts, pedigree Total Legs, Vienna Carrier in My Rabbits, and the Glide Pending breeding fix.",
-  "pub_date": "2026-12-15T16:13:33Z",
+  "version": "0.1.93",
+  "notes": "Fixes false birth-date conflicts in rabbit merges, adds searchable name and tattoo pickers, and shows breeding records and linked litters in the merge preview. Retains real pedigree checks and verified backups.",
+  "pub_date": "2026-12-18T03:22:21Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWDVuSElZQU5LRytPRXlWaDZtcGtLK2o4SnozSWZONWtkMlgyR0FMU1lObWRzUTRXVGRnVzFrNjZkSVpoRHZzVTBSN2ZPd2FjbzZlU1kyVk51WjI2eHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUwMDA3CWZpbGU6U2hvd1RhaWxzLlByb18wLjEuOTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS45MQpSNmF5OHZ3U2NXY09BcjdUTzQ3RTZhTVF5MDlkVGZCbXVZN0gxSWttbzNBcWNtSTlWa1lPU3I0SnVIK21mTndDUzNOalJjVElQSmppSGhlbWJidndCUT09Cg==",
-      "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.91/ShowTails.Pro_0.1.91_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWDVSZFVRdzJMUXRHTDJJeHZMVXlRc0c2NlNlNmxWMUVGUUdOand0WU1ReFYxYUkrcldvTmFsK2tCMFg1eDI4d1dKeHIvc25tREhIUUVIcFNKQjBhSHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTYzNTA4CWZpbGU6U2hvd1RhaWxzLlByb18wLjEuOTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS45MwpLRnpqcHd4ZTNWc0xlOCt0WS8xalhXWE1rWnNmOE1uTVBkN2VMaDRkTTdud3E1N3RhRHYwZU5Ma1B3WldtVjdKcUY3dHdXV0JyRXllSkVlUDhYRk5DUT09Cg==",
+      "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.93/ShowTails.Pro_0.1.93_x64-setup.exe"
     }
   }
 }
