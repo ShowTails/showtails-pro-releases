@@ -1,11 +1,11 @@
 {
-  "version": "0.1.96",
-  "notes": "Fixes kit weight preservation when promoting rabbits from litters and shows consistent weights across My Rabbits and pedigrees. Adds guided dependency-first duplicate-parent review and safe atomic merging, preserving all related records and creating a recoverable backup before changes. Conflicting or ambiguous identities remain blocked for review.",
-  "pub_date": "2026-12-31T19:48:25Z",
+  "version": "0.1.97",
+  "notes": "Improves duplicate-rabbit merging and Evans data reconciliation. Fixes overlapping phenotype records, recognizes equivalent legacy variety and birth-date formats, and safely reconciles missing tattoos where independent registration and identity evidence agree. Preserves existing records and recovery backups; genuine conflicts remain available for manual review.",
+  "pub_date": "2027-01-01T15:39:07Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWC9ubUw3YkZuUndUTUcrdnA1VGxibUE5SEpaY3RjVnpvUGVFNmIxQUNBaVl4WTZQWHBzeUg2bzE4UFN5QTE2ZW5aVzN4Y0E0Vkt4S2ZNTUJoMG9UbWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzQ1ODA3CWZpbGU6U2hvd1RhaWxzLlByb18wLjEuOTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS45NgpmWWwwOWhUdVFpVDBJeDNiWU9Qc3NGd0o5NUJyUnZyd0wyODJLUEUzYnpFWkREUXlhdEZUM3NCcU03clRvbTJLRmh4YkNkYW5sZnpsUGVYd2MzeEhEZz09Cg==",
-      "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.96/ShowTails.Pro_0.1.96_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGIzSENLOVpOWHhWRm0xUzBSN1lBdWw4bjExcWRLQ0xQcE5PVGhYQjhSem5RNDhFbFV5eFVHaCtNVDkzdkFCSjVSWHJITWtMeXpOV2lXandoSmJRaEorbExwempKYXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE3MTgzCWZpbGU6U2hvd1RhaWxzLlByb18wLjEuOTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS45NwpYRjdlRkR4azZDQm02Vmx3UTBoTkkxTmo0QVRXUy9uQ3FNWFdIakV1d2I2OXhpSEpwS1hNU1Y1RGxoRXVVT3MwT1NKUWZ5L25JYkt2Z0k0RWYzbHVDUT09Cg==",
+      "url": "https://github.com/ShowTails/showtails-pro-releases/releases/download/v0.1.97/ShowTails.Pro_0.1.97_x64-setup.exe"
     }
   }
 }
